@@ -85,13 +85,7 @@ Honest note: v1 traffic is protected by pairing + accept prompts on your home ne
   <img src="assets/screenshots/tv-home-real.jpg" width="720" alt="BlipSend running on a real Fire TV Stick">
 </p>
 
-<p align="center">
-  <img src="assets/screenshots/tv-home.png" width="720" alt="BlipSend home on Android TV">
-</p>
 
-<p align="center">
-  <img src="assets/screenshots/tv-send.png" width="720" alt="Sending files from Android TV with BlipSend">
-</p>
 
 ### Phone
 
