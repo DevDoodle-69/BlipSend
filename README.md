@@ -46,7 +46,7 @@ One APK works on both phone and TV. The app detects what it is running on and ad
 
 Nothing ever leaves your home network. There is no server.
 
-See [`examples/`](examples/) for illustrative code showing the workflow and project structure. (Example code only — the app source itself is not published.)
+See [`docs/WORKFLOW.md`](docs/WORKFLOW.md) for the full workflow and project structure.
 
 ## Install
 
@@ -106,18 +106,25 @@ Honest note: v1 traffic is protected by pairing + accept prompts on your home ne
 ```
 BlipSend/
 ├── README.md
+├── app/
+│   └── src/main/
+│       ├── AndroidManifest.xml
+│       ├── java/blip/send/
+│       │   ├── MainActivity.kt
+│       │   ├── Discovery.kt
+│       │   ├── Pairing.kt
+│       │   ├── Transfer.kt
+│       │   ├── Ui.kt
+│       │   └── Store.kt
+│       └── res/values/strings.xml
 ├── assets/
 │   ├── app-icon.png
 │   └── screenshots/
-└── examples/
-    ├── workflow.md
-    ├── discovery-example.kt
-    ├── pairing-example.kt
-    ├── transfer-example.kt
-    └── project-structure.md
+└── docs/
+    └── WORKFLOW.md
 ```
 
-The `examples/` folder contains short illustrative code showing the ideas behind discovery, pairing, and transfer. It is not the app source code.
+The `app/` directory shows the project structure and workflow of the app: discovery, pairing, transfer, interface and storage. See [`docs/WORKFLOW.md`](docs/WORKFLOW.md) for how a transfer flows from pick to verified.
 
 ## Requirements
 

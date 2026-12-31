@@ -1,7 +1,9 @@
+package blip.send
+
 import java.io.File
 import java.security.MessageDigest
 
-object TransferExample {
+object Transfer {
 
     private const val CHUNK = 64 * 1024
 
@@ -18,4 +20,7 @@ object TransferExample {
         return digest.digest().joinToString("") { "%02x".format(it) }
     }
 
+    fun resumeOffset(partial: File): Long {
+        return if (partial.exists()) partial.length() else 0L
+    }
 }

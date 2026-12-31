@@ -1,6 +1,8 @@
+package blip.send
+
 import java.security.SecureRandom
 
-class PairingExample {
+class Pairing {
 
     private var expectedCode: String? = null
     private var expiresAtMs: Long = 0
@@ -14,10 +16,9 @@ class PairingExample {
 
     fun verify(typed: String): Boolean {
         val ok = expectedCode != null &&
-                 typed.replace(" ", "") == expectedCode &&
-                 System.currentTimeMillis() < expiresAtMs
+            typed.replace(" ", "") == expectedCode &&
+            System.currentTimeMillis() < expiresAtMs
         expectedCode = null
         return ok
-
     }
 }
