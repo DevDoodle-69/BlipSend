@@ -50,7 +50,7 @@ See [`docs/WORKFLOW.md`](docs/WORKFLOW.md) for the full workflow and project str
 
 ## Install
 
-Download **BlipSend.apk** from the [Releases](https://github.com/DevDoodle-69/BlipSend/releases) page — direct download: [BlipSend.apk v1.0](https://github.com/DevDoodle-69/BlipSend/releases/download/v1.0/BlipSend.apk), then:
+Download **BlipSend.apk** from the [Releases](https://github.com/NZ-R/BlipSend/releases) page — direct download: [BlipSend.apk v1.0](https://github.com/NZ-R/BlipSend/releases/download/v1.0/BlipSend.apk), then:
 
 **Phone**
 1. Open the APK and allow "Install unknown apps" for your file manager/browser if asked.
